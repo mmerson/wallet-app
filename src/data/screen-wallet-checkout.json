@@ -1,0 +1,551 @@
+{
+  "frame": {
+    "id": "screen-wallet-checkout",
+    "name": "Wallet Checkout",
+    "width": 375,
+    "height": 1200,
+    "layoutMode": "VERTICAL",
+    "primaryAxisSizingMode": "AUTO",
+    "counterAxisSizingMode": "FIXED",
+    "itemSpacing": "spacing/md",
+    "paddingTop": 0,
+    "paddingBottom": "spacing/4xl",
+    "paddingLeft": 0,
+    "paddingRight": 0,
+    "clipsContent": true,
+    "fills": [{ "type": "SOLID", "color": "color/bg/neutral/secondary" }]
+  },
+  "nodes": [
+    {
+      "id": "promo-section",
+      "type": "FRAME",
+      "name": "Promo Section",
+      "layoutMode": "VERTICAL",
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "layoutAlign": "STRETCH",
+      "itemSpacing": "spacing/lg",
+      "padding": "spacing/lg",
+      "fills": [],
+      "children": [
+        {
+          "id": "promo-header",
+          "type": "TEXT",
+          "name": "Promo Header",
+          "text": "Mes 2 promotions exclusives",
+          "textStyle": "body/small",
+          "color": "color/content/neutral/primary",
+          "token": "body/small",
+          "layoutAlign": "STRETCH"
+        },
+        {
+          "id": "promo-card-1",
+          "type": "FRAME",
+          "name": "PromoCard 1",
+          "layoutMode": "VERTICAL",
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "AUTO",
+          "layoutAlign": "STRETCH",
+          "itemSpacing": "spacing/md",
+          "padding": "spacing/lg",
+          "cornerRadius": "border-radius/card",
+          "fills": [{ "type": "SOLID", "color": "color/bg/neutral/primary" }],
+          "strokes": [{ "type": "SOLID", "color": "color/border/neutral/primary" }],
+          "strokeWeight": 1,
+          "token": "Card/default",
+          "children": [
+            {
+              "id": "p1-title",
+              "type": "TEXT",
+              "name": "PromoCard Title",
+              "text": "- {Amount off} € sur {Target} {Brand}",
+              "textStyle": "body/bold-text",
+              "color": "color/content/neutral/primary",
+              "layoutAlign": "STRETCH"
+            },
+            {
+              "id": "p1-condition",
+              "type": "TEXT",
+              "name": "PromoCard Condition",
+              "text": "À partir de {Cart min} € d'achat {Brand}",
+              "textStyle": "body/small-regular",
+              "color": "color/content/neutral/secondary",
+              "layoutAlign": "STRETCH"
+            },
+            {
+              "id": "p1-gift",
+              "type": "TEXT",
+              "name": "PromoCard Gift",
+              "text": "Cadeau: Serum Oxypur 100mL",
+              "textStyle": "body/small-regular",
+              "color": "color/content/neutral/primary",
+              "layoutAlign": "STRETCH"
+            },
+            {
+              "id": "p1-divider",
+              "type": "FRAME",
+              "name": "Divider",
+              "layoutAlign": "STRETCH",
+              "width": 311,
+              "height": 1,
+              "fills": [{ "type": "SOLID", "color": "color/border/neutral/primary" }],
+              "token": "Divider/grey"
+            },
+            {
+              "id": "p1-footer",
+              "type": "FRAME",
+              "name": "PromoCard Footer",
+              "layoutMode": "HORIZONTAL",
+              "primaryAxisSizingMode": "AUTO",
+              "primaryAxisAlignItems": "SPACE_BETWEEN",
+              "counterAxisAlignItems": "CENTER",
+              "counterAxisSizingMode": "AUTO",
+              "layoutAlign": "STRETCH",
+              "itemSpacing": "spacing/md",
+              "fills": [],
+              "children": [
+                {
+                  "id": "p1-expiry",
+                  "type": "TEXT",
+                  "name": "Expiry",
+                  "text": "Jusqu'au 24/12/24 00:00",
+                  "textStyle": "body/tiny-regular",
+                  "color": "color/content/neutral/secondary"
+                },
+                {
+                  "id": "p1-cta",
+                  "type": "TEXT",
+                  "name": "CTA En profiter",
+                  "text": "En profiter →",
+                  "textStyle": "button/sm",
+                  "color": "color/content/textlink/default",
+                  "token": "Button/ghost"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "promo-card-2",
+          "type": "FRAME",
+          "name": "PromoCard 2",
+          "layoutMode": "VERTICAL",
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "AUTO",
+          "layoutAlign": "STRETCH",
+          "itemSpacing": "spacing/md",
+          "padding": "spacing/lg",
+          "cornerRadius": "border-radius/card",
+          "fills": [{ "type": "SOLID", "color": "color/bg/neutral/primary" }],
+          "strokes": [{ "type": "SOLID", "color": "color/border/neutral/primary" }],
+          "strokeWeight": 1,
+          "token": "Card/default",
+          "children": [
+            {
+              "id": "p2-title",
+              "type": "TEXT",
+              "name": "PromoCard Title",
+              "text": "- {Amount off} € sur {Target} {Brand}",
+              "textStyle": "body/bold-text",
+              "color": "color/content/neutral/primary",
+              "layoutAlign": "STRETCH"
+            },
+            {
+              "id": "p2-condition",
+              "type": "TEXT",
+              "name": "PromoCard Condition",
+              "text": "À partir de {Cart min} € d'achat {Brand}",
+              "textStyle": "body/small-regular",
+              "color": "color/content/neutral/secondary",
+              "layoutAlign": "STRETCH"
+            },
+            {
+              "id": "p2-gift",
+              "type": "TEXT",
+              "name": "PromoCard Gift",
+              "text": "Cadeau: Serum Oxypur 100mL",
+              "textStyle": "body/small-regular",
+              "color": "color/content/neutral/primary",
+              "layoutAlign": "STRETCH"
+            },
+            {
+              "id": "p2-divider",
+              "type": "FRAME",
+              "name": "Divider",
+              "layoutAlign": "STRETCH",
+              "width": 311,
+              "height": 1,
+              "fills": [{ "type": "SOLID", "color": "color/border/neutral/primary" }],
+              "token": "Divider/grey"
+            },
+            {
+              "id": "p2-footer",
+              "type": "FRAME",
+              "name": "PromoCard Footer",
+              "layoutMode": "HORIZONTAL",
+              "primaryAxisSizingMode": "AUTO",
+              "primaryAxisAlignItems": "SPACE_BETWEEN",
+              "counterAxisAlignItems": "CENTER",
+              "counterAxisSizingMode": "AUTO",
+              "layoutAlign": "STRETCH",
+              "itemSpacing": "spacing/md",
+              "fills": [],
+              "children": [
+                {
+                  "id": "p2-expiry",
+                  "type": "TEXT",
+                  "name": "Expiry",
+                  "text": "Jusqu'au 24/12/24 00:00",
+                  "textStyle": "body/tiny-regular",
+                  "color": "color/content/neutral/secondary"
+                },
+                {
+                  "id": "p2-cta",
+                  "type": "TEXT",
+                  "name": "CTA En profiter",
+                  "text": "En profiter →",
+                  "textStyle": "button/sm",
+                  "color": "color/content/textlink/default",
+                  "token": "Button/ghost"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voucher-section",
+      "type": "FRAME",
+      "name": "Voucher Section",
+      "layoutMode": "VERTICAL",
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "layoutAlign": "STRETCH",
+      "itemSpacing": "spacing/lg",
+      "padding": "spacing/lg",
+      "fills": [],
+      "children": [
+        {
+          "id": "voucher-card",
+          "type": "FRAME",
+          "name": "VoucherCard",
+          "layoutMode": "VERTICAL",
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "AUTO",
+          "layoutAlign": "STRETCH",
+          "itemSpacing": "spacing/md",
+          "padding": "spacing/lg",
+          "cornerRadius": "border-radius/card",
+          "fills": [{ "type": "SOLID", "color": "color/bg/neutral/primary" }],
+          "strokes": [{ "type": "SOLID", "color": "color/border/neutral/primary" }],
+          "strokeWeight": 1,
+          "token": "VoucherCard",
+          "children": [
+            {
+              "id": "vc-tag",
+              "type": "FRAME",
+              "name": "VoucherCard.Tag",
+              "layoutMode": "HORIZONTAL",
+              "primaryAxisSizingMode": "AUTO",
+              "counterAxisSizingMode": "AUTO",
+              "paddingTop": 2,
+              "paddingBottom": 2,
+              "paddingLeft": "spacing/md",
+              "paddingRight": "spacing/md",
+              "cornerRadius": "border-radius/sm",
+              "fills": [],
+              "strokes": [{ "type": "SOLID", "color": "#96154A" }],
+              "strokeWeight": 1,
+              "token": "Tag/outlined/violet/sm",
+              "children": [
+                {
+                  "id": "vc-tag-text",
+                  "type": "TEXT",
+                  "name": "Tag Label",
+                  "text": "Remboursement",
+                  "textStyle": "body/tiny",
+                  "color": "#96154A"
+                }
+              ]
+            },
+            {
+              "id": "vc-content",
+              "type": "FRAME",
+              "name": "VoucherCard.Content",
+              "layoutMode": "HORIZONTAL",
+              "primaryAxisSizingMode": "AUTO",
+              "primaryAxisAlignItems": "SPACE_BETWEEN",
+              "counterAxisAlignItems": "CENTER",
+              "counterAxisSizingMode": "AUTO",
+              "layoutAlign": "STRETCH",
+              "itemSpacing": "spacing/lg",
+              "fills": [],
+              "children": [
+                {
+                  "id": "vc-info",
+                  "type": "FRAME",
+                  "name": "VoucherCard.Info",
+                  "layoutMode": "VERTICAL",
+                  "primaryAxisSizingMode": "AUTO",
+                  "counterAxisSizingMode": "AUTO",
+                  "itemSpacing": "spacing/0",
+                  "layoutGrow": 1,
+                  "fills": [],
+                  "children": [
+                    {
+                      "id": "vc-title",
+                      "type": "TEXT",
+                      "name": "VoucherCard.Title",
+                      "text": "Bon d'achat Veepee",
+                      "textStyle": "body/text",
+                      "color": "color/content/neutral/primary",
+                      "layoutAlign": "STRETCH"
+                    },
+                    {
+                      "id": "vc-subtitle",
+                      "type": "TEXT",
+                      "name": "VoucherCard.Subtitle",
+                      "text": "Remboursement",
+                      "textStyle": "body/small-regular",
+                      "color": "color/content/neutral/secondary",
+                      "layoutAlign": "STRETCH"
+                    }
+                  ]
+                },
+                {
+                  "id": "vc-price",
+                  "type": "TEXT",
+                  "name": "VoucherCard.Price",
+                  "text": "57,20€",
+                  "textStyle": "price/main/md",
+                  "color": "color/content/brand/default",
+                  "token": "Price/brand/main"
+                }
+              ]
+            },
+            {
+              "id": "vc-footer",
+              "type": "FRAME",
+              "name": "VoucherCard.Footer",
+              "layoutMode": "HORIZONTAL",
+              "primaryAxisSizingMode": "AUTO",
+              "primaryAxisAlignItems": "SPACE_BETWEEN",
+              "counterAxisAlignItems": "CENTER",
+              "counterAxisSizingMode": "AUTO",
+              "layoutAlign": "STRETCH",
+              "paddingTop": "spacing/md",
+              "fills": [],
+              "strokes": [{ "type": "SOLID", "color": "color/border/neutral/primary" }],
+              "strokeWeight": 1,
+              "strokeAlign": "INSIDE",
+              "dashPattern": [4, 4],
+              "children": [
+                {
+                  "id": "vc-date",
+                  "type": "TEXT",
+                  "name": "VoucherCard.Date",
+                  "text": "Jusqu'au 24/12/24",
+                  "textStyle": "body/tiny-regular",
+                  "color": "color/content/neutral/secondary"
+                },
+                {
+                  "id": "vc-switch-placeholder",
+                  "type": "FRAME",
+                  "name": "VoucherCard.Switch",
+                  "width": 40,
+                  "height": 24,
+                  "cornerRadius": "border-radius/full",
+                  "fills": [{ "type": "SOLID", "color": "color/border/neutral/tertiary" }],
+                  "token": "Switch/small/off"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mgm-section",
+      "type": "FRAME",
+      "name": "MGM Referral",
+      "layoutMode": "VERTICAL",
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "layoutAlign": "STRETCH",
+      "itemSpacing": "spacing/lg",
+      "padding": "spacing/lg",
+      "cornerRadius": "border-radius/card",
+      "fills": [{ "type": "SOLID", "color": "color/bg/neutral/primary" }],
+      "strokes": [{ "type": "SOLID", "color": "color/border/neutral/primary" }],
+      "strokeWeight": 1,
+      "children": [
+        {
+          "id": "mgm-heading",
+          "type": "TEXT",
+          "name": "MGM Heading",
+          "text": "Gagner 10€*\nn'a jamais été aussi facile.",
+          "textStyle": "body/bold-text",
+          "color": "color/content/neutral/primary",
+          "layoutAlign": "STRETCH"
+        },
+        {
+          "id": "mgm-desc",
+          "type": "TEXT",
+          "name": "MGM Description",
+          "text": "Partagez votre lien avec vos proches. Dès leur première commande, 10€ vous attendent dans vos promotions*",
+          "textStyle": "body/small-regular",
+          "color": "color/content/neutral/secondary",
+          "layoutAlign": "STRETCH"
+        },
+        {
+          "id": "mgm-field",
+          "type": "FRAME",
+          "name": "VpField — Share Link",
+          "layoutMode": "VERTICAL",
+          "primaryAxisSizingMode": "AUTO",
+          "counterAxisSizingMode": "AUTO",
+          "layoutAlign": "STRETCH",
+          "itemSpacing": "spacing/0",
+          "fills": [],
+          "token": "VpField",
+          "children": [
+            {
+              "id": "mgm-field-label",
+              "type": "TEXT",
+              "name": "Field Label",
+              "text": "Lien à partager",
+              "textStyle": "body/small-regular",
+              "color": "color/content/neutral/secondary",
+              "layoutAlign": "STRETCH"
+            },
+            {
+              "id": "mgm-field-input",
+              "type": "FRAME",
+              "name": "Field Input",
+              "layoutMode": "HORIZONTAL",
+              "primaryAxisSizingMode": "AUTO",
+              "primaryAxisAlignItems": "SPACE_BETWEEN",
+              "counterAxisAlignItems": "CENTER",
+              "counterAxisSizingMode": "FIXED",
+              "layoutAlign": "STRETCH",
+              "width": 311,
+              "height": 44,
+              "paddingLeft": "spacing/lg",
+              "paddingRight": "spacing/lg",
+              "cornerRadius": "border-radius/sm",
+              "fills": [{ "type": "SOLID", "color": "color/bg/neutral/primary" }],
+              "strokes": [{ "type": "SOLID", "color": "color/border/neutral/primary" }],
+              "strokeWeight": 1,
+              "children": [
+                {
+                  "id": "mgm-field-value",
+                  "type": "TEXT",
+                  "name": "Field Value",
+                  "text": "https://www.veepee.fr/gr/registration?mgmcode=57E7AA52",
+                  "textStyle": "body/small-regular",
+                  "color": "color/content/neutral/primary",
+                  "layoutGrow": 1
+                },
+                {
+                  "id": "mgm-field-copy",
+                  "type": "TEXT",
+                  "name": "Copy Action",
+                  "text": "Copier",
+                  "textStyle": "body/small",
+                  "color": "color/content/textlink/default"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mgm-share-btn",
+          "type": "FRAME",
+          "name": "Button — Partager mon lien",
+          "layoutMode": "HORIZONTAL",
+          "primaryAxisSizingMode": "AUTO",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "counterAxisSizingMode": "FIXED",
+          "layoutAlign": "STRETCH",
+          "width": 311,
+          "height": 44,
+          "cornerRadius": "border-radius/sm",
+          "fills": [{ "type": "SOLID", "color": "color/bg/brand/default" }],
+          "token": "Button/primary/md",
+          "children": [
+            {
+              "id": "mgm-share-label",
+              "type": "TEXT",
+              "name": "Button Label",
+              "text": "Partager mon lien",
+              "textStyle": "button/md",
+              "color": "#ffffff"
+            }
+          ]
+        },
+        {
+          "id": "mgm-disclaimer",
+          "type": "TEXT",
+          "name": "MGM Disclaimer",
+          "text": "*Voir conditions",
+          "textStyle": "body/tiny-regular",
+          "color": "color/content/neutral/secondary",
+          "layoutAlign": "STRETCH"
+        }
+      ]
+    },
+    {
+      "id": "legal-section",
+      "type": "FRAME",
+      "name": "Legal Conditions",
+      "layoutMode": "VERTICAL",
+      "primaryAxisSizingMode": "AUTO",
+      "counterAxisSizingMode": "AUTO",
+      "layoutAlign": "STRETCH",
+      "itemSpacing": "spacing/lg",
+      "padding": "spacing/lg",
+      "fills": [],
+      "children": [
+        {
+          "id": "legal-btn",
+          "type": "FRAME",
+          "name": "Button — Conditions d'utilisation",
+          "layoutMode": "HORIZONTAL",
+          "primaryAxisSizingMode": "AUTO",
+          "primaryAxisAlignItems": "CENTER",
+          "counterAxisAlignItems": "CENTER",
+          "counterAxisSizingMode": "FIXED",
+          "layoutAlign": "STRETCH",
+          "width": 343,
+          "height": 44,
+          "cornerRadius": "border-radius/sm",
+          "fills": [{ "type": "SOLID", "color": "color/bg/neutral/primary" }],
+          "strokes": [{ "type": "SOLID", "color": "#e2e2e5" }],
+          "strokeWeight": 1,
+          "token": "Button/secondary/md",
+          "children": [
+            {
+              "id": "legal-btn-label",
+              "type": "TEXT",
+              "name": "Button Label",
+              "text": "Conditions d'utilisation",
+              "textStyle": "button/md",
+              "color": "color/content/neutral/primary"
+            }
+          ]
+        },
+        {
+          "id": "legal-body",
+          "type": "TEXT",
+          "name": "Legal Text",
+          "text": "Certaines promotions et bons d'achat Veepee sont valables uniquement sur les offres vendues par Veepee à l'exception des ventes Return, Les Presque Parfaits et Veepee Hours. Les bons d'achat Veepee sont cumulables dans un seul panier, en revanche certaines promotions ne le sont pas. Un montant minimum d'achat peut être requis.",
+          "textStyle": "body/tiny-regular",
+          "color": "color/content/neutral/secondary",
+          "layoutAlign": "STRETCH"
+        }
+      ]
+    }
+  ]
+}

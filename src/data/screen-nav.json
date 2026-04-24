@@ -1,0 +1,95 @@
+{
+  "frame": {
+    "id": "screen-nav",
+    "name": "Nav - Mes promotions et bons d'achat",
+    "width": 375,
+    "height": 812,
+    "fills": [{ "type": "SOLID", "color": "#FFFFFF", "opacity": 1 }]
+  },
+  "nodes": [
+    {
+      "id": "status-time",
+      "type": "TEXT",
+      "name": "StatusBar Time",
+      "text": "09:41",
+      "x": 30,
+      "y": 14,
+      "fontFamily": "HK Grotesk",
+      "fontWeight": 600,
+      "fontSize": 15,
+      "color": "#31313A"
+    },
+    {
+      "id": "nav-title",
+      "type": "TEXT",
+      "name": "Navigation Title",
+      "text": "Mes promotions et bons d'achat",
+      "x": 48,
+      "y": 56,
+      "fontFamily": "HK Grotesk",
+      "fontWeight": 500,
+      "fontSize": 18,
+      "color": "#31313A"
+    },
+    {
+      "id": "tabs-bar",
+      "type": "FRAME",
+      "name": "VpTabs",
+      "x": 0,
+      "y": 88,
+      "width": 375,
+      "height": 48,
+      "layoutMode": "HORIZONTAL",
+      "fills": [{ "type": "SOLID", "color": "#FFFFFF", "opacity": 1 }],
+      "strokes": [{ "type": "SOLID", "color": "#E0E0E3", "opacity": 1 }],
+      "strokeWeight": 1,
+      "children": []
+    },
+    {
+      "id": "tab-apercu",
+      "type": "TEXT",
+      "name": "Tab Aperçu (active)",
+      "text": "Aperçu",
+      "x": 40,
+      "y": 102,
+      "fontFamily": "HK Grotesk",
+      "fontWeight": 700,
+      "fontSize": 16,
+      "color": "#EC008C"
+    },
+    {
+      "id": "tab-bons",
+      "type": "TEXT",
+      "name": "Tab Bons d'achat",
+      "text": "Bons d'achat",
+      "x": 138,
+      "y": 102,
+      "fontFamily": "HK Grotesk",
+      "fontWeight": 500,
+      "fontSize": 16,
+      "color": "#69696F"
+    },
+    {
+      "id": "tab-promotions",
+      "type": "TEXT",
+      "name": "Tab Promotions",
+      "text": "Promotions",
+      "x": 270,
+      "y": 102,
+      "fontFamily": "HK Grotesk",
+      "fontWeight": 500,
+      "fontSize": 16,
+      "color": "#69696F"
+    },
+    {
+      "id": "tab-active-indicator",
+      "type": "FRAME",
+      "name": "Active Tab Indicator",
+      "x": 20,
+      "y": 134,
+      "width": 90,
+      "height": 2,
+      "fills": [{ "type": "SOLID", "color": "#EC008C", "opacity": 1 }]
+    }
+  ]
+}

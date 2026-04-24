@@ -1,0 +1,645 @@
+{
+  "frame": {
+    "id": "screen-test-vouchers",
+    "name": "Test — 3 Vouchers",
+    "width": 375,
+    "height": 900,
+    "layoutMode": "VERTICAL",
+    "itemSpacing": "spacing/lg",
+    "paddingTop": "spacing/lg",
+    "paddingBottom": "spacing/4xl",
+    "paddingLeft": "spacing/lg",
+    "paddingRight": "spacing/lg",
+    "clipsContent": true,
+    "fills": [
+      {
+        "type": "SOLID",
+        "color": "color/bg/neutral/secondary"
+      }
+    ],
+    "primaryAxisAlignItems": "MIN",
+    "counterAxisAlignItems": "MIN",
+    "layoutSizingHorizontal": "FIXED",
+    "layoutSizingVertical": "HUG"
+  },
+  "nodes": [
+    {
+      "id": "voucher-1",
+      "type": "FRAME",
+      "name": "VoucherCard 1",
+      "layoutMode": "VERTICAL",
+      "itemSpacing": "spacing/md",
+      "padding": "spacing/lg",
+      "cornerRadius": "border-radius/card",
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "color/bg/neutral/primary"
+        }
+      ],
+      "strokes": [
+        {
+          "type": "SOLID",
+          "color": "color/border/neutral/primary"
+        }
+      ],
+      "strokeWeight": 1,
+      "token": "VoucherCard",
+      "children": [
+        {
+          "id": "v1-tag",
+          "type": "FRAME",
+          "name": "VoucherCard.Tag",
+          "layoutMode": "HORIZONTAL",
+          "paddingTop": 2,
+          "paddingBottom": 2,
+          "paddingLeft": "spacing/md",
+          "paddingRight": "spacing/md",
+          "cornerRadius": "border-radius/sm",
+          "fills": [],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "color": "#96154A"
+            }
+          ],
+          "strokeWeight": 1,
+          "token": "Tag/outlined/violet/sm",
+          "children": [
+            {
+              "id": "v1-tag-text",
+              "type": "TEXT",
+              "name": "Tag Label",
+              "text": "Remboursement",
+              "textStyle": "body/tiny",
+              "color": "#96154A",
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG"
+            }
+          ],
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "itemSpacing": 0,
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        {
+          "id": "v1-content",
+          "type": "FRAME",
+          "name": "VoucherCard.Content",
+          "layoutMode": "HORIZONTAL",
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "itemSpacing": "spacing/lg",
+          "fills": [],
+          "children": [
+            {
+              "id": "v1-info",
+              "type": "FRAME",
+              "name": "VoucherCard.Info",
+              "layoutMode": "VERTICAL",
+              "itemSpacing": "spacing/0",
+              "fills": [],
+              "children": [
+                {
+                  "id": "v1-title",
+                  "type": "TEXT",
+                  "name": "VoucherCard.Title",
+                  "text": "Bon d'achat Veepee",
+                  "textStyle": "body/text",
+                  "color": "color/content/neutral/primary",
+                  "layoutSizingHorizontal": "FILL",
+                  "layoutSizingVertical": "HUG"
+                },
+                {
+                  "id": "v1-subtitle",
+                  "type": "TEXT",
+                  "name": "VoucherCard.Subtitle",
+                  "text": "Remboursement commande #VPR-42891",
+                  "textStyle": "body/small-regular",
+                  "color": "color/content/neutral/secondary",
+                  "layoutSizingHorizontal": "FILL",
+                  "layoutSizingVertical": "HUG"
+                }
+              ],
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "layoutSizingHorizontal": "FILL",
+              "layoutSizingVertical": "HUG"
+            },
+            {
+              "id": "v1-price",
+              "type": "TEXT",
+              "name": "VoucherCard.Price",
+              "text": "57,20€",
+              "textStyle": "price/main/md",
+              "color": "color/content/brand/default",
+              "token": "Price/brand/main",
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG"
+            }
+          ],
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        {
+          "id": "v1-footer",
+          "type": "FRAME",
+          "name": "VoucherCard.Footer",
+          "layoutMode": "HORIZONTAL",
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "paddingTop": "spacing/md",
+          "fills": [],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "color": "color/border/neutral/primary"
+            }
+          ],
+          "strokeWeight": 1,
+          "strokeAlign": "INSIDE",
+          "dashPattern": [
+            4,
+            4
+          ],
+          "children": [
+            {
+              "id": "v1-date",
+              "type": "TEXT",
+              "name": "VoucherCard.Date",
+              "text": "Jusqu'au 30/06/25",
+              "textStyle": "body/tiny-regular",
+              "color": "color/content/neutral/secondary",
+              "layoutSizingHorizontal": "FILL",
+              "layoutSizingVertical": "HUG"
+            },
+            {
+              "id": "v1-switch",
+              "type": "FRAME",
+              "name": "VpSwitch",
+              "width": 40,
+              "height": 24,
+              "cornerRadius": "border-radius/full",
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "color": "color/bg/brand/default"
+                }
+              ],
+              "token": "VpSwitch/on",
+              "children": [
+                {
+                  "id": "v1-switch-thumb",
+                  "type": "FRAME",
+                  "name": "VpSwitch.Thumb",
+                  "width": 20,
+                  "height": 20,
+                  "cornerRadius": "border-radius/full",
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "color": "#ffffff"
+                    }
+                  ],
+                  "token": "VpSwitch.Thumb",
+                  "layoutMode": "VERTICAL",
+                  "primaryAxisAlignItems": "MIN",
+                  "counterAxisAlignItems": "MIN",
+                  "itemSpacing": 0,
+                  "layoutSizingHorizontal": "FILL",
+                  "layoutSizingVertical": "HUG"
+                }
+              ],
+              "layoutMode": "VERTICAL",
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "itemSpacing": 0,
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "FIXED"
+            }
+          ],
+          "itemSpacing": 0,
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      ],
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG"
+    },
+    {
+      "id": "voucher-2",
+      "type": "FRAME",
+      "name": "VoucherCard 2",
+      "layoutMode": "VERTICAL",
+      "itemSpacing": "spacing/md",
+      "padding": "spacing/lg",
+      "cornerRadius": "border-radius/card",
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "color/bg/neutral/primary"
+        }
+      ],
+      "strokes": [
+        {
+          "type": "SOLID",
+          "color": "color/border/neutral/primary"
+        }
+      ],
+      "strokeWeight": 1,
+      "token": "VoucherCard",
+      "children": [
+        {
+          "id": "v2-tag",
+          "type": "FRAME",
+          "name": "VoucherCard.Tag",
+          "layoutMode": "HORIZONTAL",
+          "paddingTop": 2,
+          "paddingBottom": 2,
+          "paddingLeft": "spacing/md",
+          "paddingRight": "spacing/md",
+          "cornerRadius": "border-radius/sm",
+          "fills": [],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "color": "color/content/brand/default"
+            }
+          ],
+          "strokeWeight": 1,
+          "token": "Tag/outlined/brand/sm",
+          "children": [
+            {
+              "id": "v2-tag-text",
+              "type": "TEXT",
+              "name": "Tag Label",
+              "text": "Cadeau",
+              "textStyle": "body/tiny",
+              "color": "color/content/brand/default",
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG"
+            }
+          ],
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "itemSpacing": 0,
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        {
+          "id": "v2-content",
+          "type": "FRAME",
+          "name": "VoucherCard.Content",
+          "layoutMode": "HORIZONTAL",
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "itemSpacing": "spacing/lg",
+          "fills": [],
+          "children": [
+            {
+              "id": "v2-info",
+              "type": "FRAME",
+              "name": "VoucherCard.Info",
+              "layoutMode": "VERTICAL",
+              "itemSpacing": "spacing/0",
+              "fills": [],
+              "children": [
+                {
+                  "id": "v2-title",
+                  "type": "TEXT",
+                  "name": "VoucherCard.Title",
+                  "text": "Bon d'achat Veepee",
+                  "textStyle": "body/text",
+                  "color": "color/content/neutral/primary",
+                  "layoutSizingHorizontal": "FILL",
+                  "layoutSizingVertical": "HUG"
+                },
+                {
+                  "id": "v2-subtitle",
+                  "type": "TEXT",
+                  "name": "VoucherCard.Subtitle",
+                  "text": "Offert par parrainage",
+                  "textStyle": "body/small-regular",
+                  "color": "color/content/neutral/secondary",
+                  "layoutSizingHorizontal": "FILL",
+                  "layoutSizingVertical": "HUG"
+                }
+              ],
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "layoutSizingHorizontal": "FILL",
+              "layoutSizingVertical": "HUG"
+            },
+            {
+              "id": "v2-price",
+              "type": "TEXT",
+              "name": "VoucherCard.Price",
+              "text": "10,00€",
+              "textStyle": "price/main/md",
+              "color": "color/content/brand/default",
+              "token": "Price/brand/main",
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG"
+            }
+          ],
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        {
+          "id": "v2-footer",
+          "type": "FRAME",
+          "name": "VoucherCard.Footer",
+          "layoutMode": "HORIZONTAL",
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "paddingTop": "spacing/md",
+          "fills": [],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "color": "color/border/neutral/primary"
+            }
+          ],
+          "strokeWeight": 1,
+          "strokeAlign": "INSIDE",
+          "dashPattern": [
+            4,
+            4
+          ],
+          "children": [
+            {
+              "id": "v2-date",
+              "type": "TEXT",
+              "name": "VoucherCard.Date",
+              "text": "Jusqu'au 15/09/25",
+              "textStyle": "body/tiny-regular",
+              "color": "color/content/neutral/secondary",
+              "layoutSizingHorizontal": "FILL",
+              "layoutSizingVertical": "HUG"
+            },
+            {
+              "id": "v2-switch",
+              "type": "FRAME",
+              "name": "VpSwitch",
+              "width": 40,
+              "height": 24,
+              "cornerRadius": "border-radius/full",
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "color": "color/bg/brand/default"
+                }
+              ],
+              "token": "VpSwitch/on",
+              "children": [
+                {
+                  "id": "v2-switch-thumb",
+                  "type": "FRAME",
+                  "name": "VpSwitch.Thumb",
+                  "width": 20,
+                  "height": 20,
+                  "cornerRadius": "border-radius/full",
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "color": "#ffffff"
+                    }
+                  ],
+                  "token": "VpSwitch.Thumb",
+                  "layoutMode": "VERTICAL",
+                  "primaryAxisAlignItems": "MIN",
+                  "counterAxisAlignItems": "MIN",
+                  "itemSpacing": 0,
+                  "layoutSizingHorizontal": "FILL",
+                  "layoutSizingVertical": "HUG"
+                }
+              ],
+              "layoutMode": "VERTICAL",
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "itemSpacing": 0,
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "FIXED"
+            }
+          ],
+          "itemSpacing": 0,
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      ],
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG"
+    },
+    {
+      "id": "voucher-3",
+      "type": "FRAME",
+      "name": "VoucherCard 3",
+      "layoutMode": "VERTICAL",
+      "itemSpacing": "spacing/md",
+      "padding": "spacing/lg",
+      "cornerRadius": "border-radius/card",
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "color/bg/neutral/primary"
+        }
+      ],
+      "strokes": [
+        {
+          "type": "SOLID",
+          "color": "color/border/neutral/primary"
+        }
+      ],
+      "strokeWeight": 1,
+      "token": "VoucherCard",
+      "children": [
+        {
+          "id": "v3-tag",
+          "type": "FRAME",
+          "name": "VoucherCard.Tag",
+          "layoutMode": "HORIZONTAL",
+          "paddingTop": 2,
+          "paddingBottom": 2,
+          "paddingLeft": "spacing/md",
+          "paddingRight": "spacing/md",
+          "cornerRadius": "border-radius/sm",
+          "fills": [],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "color": "#96154A"
+            }
+          ],
+          "strokeWeight": 1,
+          "token": "Tag/outlined/violet/sm",
+          "children": [
+            {
+              "id": "v3-tag-text",
+              "type": "TEXT",
+              "name": "Tag Label",
+              "text": "Geste commercial",
+              "textStyle": "body/tiny",
+              "color": "#96154A",
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG"
+            }
+          ],
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "itemSpacing": 0,
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        {
+          "id": "v3-content",
+          "type": "FRAME",
+          "name": "VoucherCard.Content",
+          "layoutMode": "HORIZONTAL",
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "itemSpacing": "spacing/lg",
+          "fills": [],
+          "children": [
+            {
+              "id": "v3-info",
+              "type": "FRAME",
+              "name": "VoucherCard.Info",
+              "layoutMode": "VERTICAL",
+              "itemSpacing": "spacing/0",
+              "fills": [],
+              "children": [
+                {
+                  "id": "v3-title",
+                  "type": "TEXT",
+                  "name": "VoucherCard.Title",
+                  "text": "Bon d'achat Veepee",
+                  "textStyle": "body/text",
+                  "color": "color/content/neutral/primary",
+                  "layoutSizingHorizontal": "FILL",
+                  "layoutSizingVertical": "HUG"
+                },
+                {
+                  "id": "v3-subtitle",
+                  "type": "TEXT",
+                  "name": "VoucherCard.Subtitle",
+                  "text": "Suite à votre réclamation #CS-7720",
+                  "textStyle": "body/small-regular",
+                  "color": "color/content/neutral/secondary",
+                  "layoutSizingHorizontal": "FILL",
+                  "layoutSizingVertical": "HUG"
+                }
+              ],
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "layoutSizingHorizontal": "FILL",
+              "layoutSizingVertical": "HUG"
+            },
+            {
+              "id": "v3-price",
+              "type": "TEXT",
+              "name": "VoucherCard.Price",
+              "text": "25,00€",
+              "textStyle": "price/main/md",
+              "color": "color/content/brand/default",
+              "token": "Price/brand/main",
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG"
+            }
+          ],
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        {
+          "id": "v3-footer",
+          "type": "FRAME",
+          "name": "VoucherCard.Footer",
+          "layoutMode": "HORIZONTAL",
+          "primaryAxisAlignItems": "SPACE_BETWEEN",
+          "counterAxisAlignItems": "CENTER",
+          "paddingTop": "spacing/md",
+          "fills": [],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "color": "color/border/neutral/primary"
+            }
+          ],
+          "strokeWeight": 1,
+          "strokeAlign": "INSIDE",
+          "dashPattern": [
+            4,
+            4
+          ],
+          "children": [
+            {
+              "id": "v3-date",
+              "type": "TEXT",
+              "name": "VoucherCard.Date",
+              "text": "Jusqu'au 01/12/25",
+              "textStyle": "body/tiny-regular",
+              "color": "color/content/neutral/secondary",
+              "layoutSizingHorizontal": "FILL",
+              "layoutSizingVertical": "HUG"
+            },
+            {
+              "id": "v3-switch",
+              "type": "FRAME",
+              "name": "VpSwitch",
+              "width": 40,
+              "height": 24,
+              "cornerRadius": "border-radius/full",
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "color": "color/border/neutral/tertiary"
+                }
+              ],
+              "token": "VpSwitch/off",
+              "children": [
+                {
+                  "id": "v3-switch-thumb",
+                  "type": "FRAME",
+                  "name": "VpSwitch.Thumb",
+                  "width": 20,
+                  "height": 20,
+                  "cornerRadius": "border-radius/full",
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "color": "#ffffff"
+                    }
+                  ],
+                  "token": "VpSwitch.Thumb",
+                  "layoutMode": "VERTICAL",
+                  "primaryAxisAlignItems": "MIN",
+                  "counterAxisAlignItems": "MIN",
+                  "itemSpacing": 0,
+                  "layoutSizingHorizontal": "FILL",
+                  "layoutSizingVertical": "HUG"
+                }
+              ],
+              "layoutMode": "VERTICAL",
+              "primaryAxisAlignItems": "MIN",
+              "counterAxisAlignItems": "MIN",
+              "itemSpacing": 0,
+              "layoutSizingHorizontal": "FIXED",
+              "layoutSizingVertical": "FIXED"
+            }
+          ],
+          "itemSpacing": 0,
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        }
+      ],
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG"
+    }
+  ]
+}

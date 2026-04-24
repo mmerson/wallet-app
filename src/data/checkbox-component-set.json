@@ -1,0 +1,925 @@
+{
+  "frame": {
+    "id": "checkbox-component-set",
+    "name": "VpCheckbox — Component Set",
+    "width": 1200,
+    "height": 900,
+    "layoutMode": "VERTICAL",
+    "layoutSizingHorizontal": "FIXED",
+    "layoutSizingVertical": "HUG",
+    "itemSpacing": "spacing/4xl",
+    "paddingTop": "spacing/4xl",
+    "paddingBottom": "spacing/4xl",
+    "paddingLeft": "spacing/4xl",
+    "paddingRight": "spacing/4xl",
+    "clipsContent": false,
+    "fills": [{ "type": "SOLID", "color": "color/bg/neutral/primary" }]
+  },
+  "nodes": [
+    {
+      "id": "section-brand",
+      "type": "FRAME",
+      "name": "Brand Variant",
+      "layoutMode": "VERTICAL",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "itemSpacing": "spacing/lg",
+      "fills": [],
+      "children": [
+        {
+          "id": "label-brand",
+          "type": "TEXT",
+          "name": "Section Label",
+          "text": "variant: brand",
+          "textStyle": "body/bold-small",
+          "color": "color/content/neutral/secondary",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        {
+          "id": "brand-row",
+          "type": "FRAME",
+          "name": "Brand States Row",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "spacing/4xl",
+          "fills": [],
+          "children": [
+            {
+              "id": "brand-default-unchecked",
+              "type": "FRAME",
+              "name": "state=Default, active=No",
+              "layoutMode": "VERTICAL",
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG",
+              "itemSpacing": "spacing/md",
+              "fills": [],
+              "token": "VpCheckbox/brand/default/unchecked",
+              "children": [
+                {
+                  "id": "b-du-wrap",
+                  "type": "FRAME",
+                  "name": "Check and Label Wrap",
+                  "layoutMode": "HORIZONTAL",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "itemSpacing": "spacing/md",
+                  "counterAxisAlignItems": "CENTER",
+                  "fills": [],
+                  "children": [
+                    {
+                      "id": "b-du-input",
+                      "type": "FRAME",
+                      "name": "CheckboxInput",
+                      "width": 20,
+                      "height": 20,
+                      "layoutMode": "VERTICAL",
+                      "layoutSizingHorizontal": "FIXED",
+                      "layoutSizingVertical": "FIXED",
+                      "primaryAxisAlignItems": "CENTER",
+                      "counterAxisAlignItems": "CENTER",
+                      "cornerRadius": "border-radius/sm",
+                      "fills": [{ "type": "SOLID", "color": "color/bg/neutral/primary" }],
+                      "strokes": [{ "type": "SOLID", "color": "color/border/neutral/secondary" }],
+                      "strokeWeight": 1.5,
+                      "children": []
+                    },
+                    {
+                      "id": "b-du-label",
+                      "type": "TEXT",
+                      "name": "Label",
+                      "text": "Accept terms and conditions",
+                      "textStyle": "body/small",
+                      "color": "color/content/neutral/primary",
+                      "layoutSizingHorizontal": "HUG",
+                      "layoutSizingVertical": "HUG"
+                    }
+                  ]
+                },
+                {
+                  "id": "b-du-state",
+                  "type": "TEXT",
+                  "name": "State Label",
+                  "text": "Default · Unchecked",
+                  "textStyle": "body/tiny-regular",
+                  "color": "color/content/neutral/secondary",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG"
+                }
+              ]
+            },
+            {
+              "id": "brand-default-checked",
+              "type": "FRAME",
+              "name": "state=Default, active=Yes",
+              "layoutMode": "VERTICAL",
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG",
+              "itemSpacing": "spacing/md",
+              "fills": [],
+              "token": "VpCheckbox/brand/default/checked",
+              "children": [
+                {
+                  "id": "b-dc-wrap",
+                  "type": "FRAME",
+                  "name": "Check and Label Wrap",
+                  "layoutMode": "HORIZONTAL",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "itemSpacing": "spacing/md",
+                  "counterAxisAlignItems": "CENTER",
+                  "fills": [],
+                  "children": [
+                    {
+                      "id": "b-dc-input",
+                      "type": "FRAME",
+                      "name": "CheckboxInput",
+                      "width": 20,
+                      "height": 20,
+                      "layoutMode": "HORIZONTAL",
+                      "layoutSizingHorizontal": "FIXED",
+                      "layoutSizingVertical": "FIXED",
+                      "primaryAxisAlignItems": "CENTER",
+                      "counterAxisAlignItems": "CENTER",
+                      "cornerRadius": "border-radius/sm",
+                      "fills": [{ "type": "SOLID", "color": "color/bg/brand/default" }],
+                      "children": [
+                        {
+                          "id": "b-dc-check",
+                          "type": "TEXT",
+                          "name": "Check Icon",
+                          "text": "✓",
+                          "fontFamily": "HK Grotesk",
+                          "fontWeight": 700,
+                          "fontSize": 14,
+                          "color": "#ffffff",
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b-dc-label",
+                      "type": "TEXT",
+                      "name": "Label",
+                      "text": "Accept terms and conditions",
+                      "textStyle": "body/small",
+                      "color": "color/content/neutral/primary",
+                      "layoutSizingHorizontal": "HUG",
+                      "layoutSizingVertical": "HUG"
+                    }
+                  ]
+                },
+                {
+                  "id": "b-dc-state",
+                  "type": "TEXT",
+                  "name": "State Label",
+                  "text": "Default · Checked",
+                  "textStyle": "body/tiny-regular",
+                  "color": "color/content/neutral/secondary",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG"
+                }
+              ]
+            },
+            {
+              "id": "brand-default-indeterminate",
+              "type": "FRAME",
+              "name": "state=Default, indeterminate=Yes",
+              "layoutMode": "VERTICAL",
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG",
+              "itemSpacing": "spacing/md",
+              "fills": [],
+              "token": "VpCheckbox/brand/default/indeterminate",
+              "children": [
+                {
+                  "id": "b-di-wrap",
+                  "type": "FRAME",
+                  "name": "Check and Label Wrap",
+                  "layoutMode": "HORIZONTAL",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "itemSpacing": "spacing/md",
+                  "counterAxisAlignItems": "CENTER",
+                  "fills": [],
+                  "children": [
+                    {
+                      "id": "b-di-input",
+                      "type": "FRAME",
+                      "name": "CheckboxInput",
+                      "width": 20,
+                      "height": 20,
+                      "layoutMode": "HORIZONTAL",
+                      "layoutSizingHorizontal": "FIXED",
+                      "layoutSizingVertical": "FIXED",
+                      "primaryAxisAlignItems": "CENTER",
+                      "counterAxisAlignItems": "CENTER",
+                      "cornerRadius": "border-radius/sm",
+                      "fills": [{ "type": "SOLID", "color": "color/bg/brand/default" }],
+                      "children": [
+                        {
+                          "id": "b-di-minus",
+                          "type": "TEXT",
+                          "name": "Indeterminate Icon",
+                          "text": "−",
+                          "fontFamily": "HK Grotesk",
+                          "fontWeight": 700,
+                          "fontSize": 14,
+                          "color": "#ffffff",
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b-di-label",
+                      "type": "TEXT",
+                      "name": "Label",
+                      "text": "Select all items",
+                      "textStyle": "body/small",
+                      "color": "color/content/neutral/primary",
+                      "layoutSizingHorizontal": "HUG",
+                      "layoutSizingVertical": "HUG"
+                    }
+                  ]
+                },
+                {
+                  "id": "b-di-state",
+                  "type": "TEXT",
+                  "name": "State Label",
+                  "text": "Default · Indeterminate",
+                  "textStyle": "body/tiny-regular",
+                  "color": "color/content/neutral/secondary",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG"
+                }
+              ]
+            },
+            {
+              "id": "brand-hover-unchecked",
+              "type": "FRAME",
+              "name": "state=Hover, active=No",
+              "layoutMode": "VERTICAL",
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG",
+              "itemSpacing": "spacing/md",
+              "fills": [],
+              "token": "VpCheckbox/brand/hover/unchecked",
+              "children": [
+                {
+                  "id": "b-hu-wrap",
+                  "type": "FRAME",
+                  "name": "Check and Label Wrap",
+                  "layoutMode": "HORIZONTAL",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "itemSpacing": "spacing/md",
+                  "counterAxisAlignItems": "CENTER",
+                  "fills": [],
+                  "children": [
+                    {
+                      "id": "b-hu-input",
+                      "type": "FRAME",
+                      "name": "CheckboxInput",
+                      "width": 20,
+                      "height": 20,
+                      "layoutMode": "VERTICAL",
+                      "layoutSizingHorizontal": "FIXED",
+                      "layoutSizingVertical": "FIXED",
+                      "primaryAxisAlignItems": "CENTER",
+                      "counterAxisAlignItems": "CENTER",
+                      "cornerRadius": "border-radius/sm",
+                      "fills": [{ "type": "SOLID", "color": "color/bg/neutral/primary" }],
+                      "strokes": [{ "type": "SOLID", "color": "color/content/neutral/primary" }],
+                      "strokeWeight": 1.5,
+                      "children": []
+                    },
+                    {
+                      "id": "b-hu-label",
+                      "type": "TEXT",
+                      "name": "Label",
+                      "text": "Accept terms and conditions",
+                      "textStyle": "body/small",
+                      "color": "color/content/neutral/primary",
+                      "layoutSizingHorizontal": "HUG",
+                      "layoutSizingVertical": "HUG"
+                    }
+                  ]
+                },
+                {
+                  "id": "b-hu-state",
+                  "type": "TEXT",
+                  "name": "State Label",
+                  "text": "Hover · Unchecked",
+                  "textStyle": "body/tiny-regular",
+                  "color": "color/content/neutral/secondary",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG"
+                }
+              ]
+            },
+            {
+              "id": "brand-hover-checked",
+              "type": "FRAME",
+              "name": "state=Hover, active=Yes",
+              "layoutMode": "VERTICAL",
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG",
+              "itemSpacing": "spacing/md",
+              "fills": [],
+              "token": "VpCheckbox/brand/hover/checked",
+              "children": [
+                {
+                  "id": "b-hc-wrap",
+                  "type": "FRAME",
+                  "name": "Check and Label Wrap",
+                  "layoutMode": "HORIZONTAL",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "itemSpacing": "spacing/md",
+                  "counterAxisAlignItems": "CENTER",
+                  "fills": [],
+                  "children": [
+                    {
+                      "id": "b-hc-input",
+                      "type": "FRAME",
+                      "name": "CheckboxInput",
+                      "width": 20,
+                      "height": 20,
+                      "layoutMode": "HORIZONTAL",
+                      "layoutSizingHorizontal": "FIXED",
+                      "layoutSizingVertical": "FIXED",
+                      "primaryAxisAlignItems": "CENTER",
+                      "counterAxisAlignItems": "CENTER",
+                      "cornerRadius": "border-radius/sm",
+                      "fills": [{ "type": "SOLID", "color": "color/bg/brand/hover" }],
+                      "children": [
+                        {
+                          "id": "b-hc-check",
+                          "type": "TEXT",
+                          "name": "Check Icon",
+                          "text": "✓",
+                          "fontFamily": "HK Grotesk",
+                          "fontWeight": 700,
+                          "fontSize": 14,
+                          "color": "#ffffff",
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "b-hc-label",
+                      "type": "TEXT",
+                      "name": "Label",
+                      "text": "Accept terms and conditions",
+                      "textStyle": "body/small",
+                      "color": "color/content/neutral/primary",
+                      "layoutSizingHorizontal": "HUG",
+                      "layoutSizingVertical": "HUG"
+                    }
+                  ]
+                },
+                {
+                  "id": "b-hc-state",
+                  "type": "TEXT",
+                  "name": "State Label",
+                  "text": "Hover · Checked",
+                  "textStyle": "body/tiny-regular",
+                  "color": "color/content/neutral/secondary",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-disabled",
+      "type": "FRAME",
+      "name": "Disabled Variant",
+      "layoutMode": "VERTICAL",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "itemSpacing": "spacing/lg",
+      "fills": [],
+      "children": [
+        {
+          "id": "label-disabled",
+          "type": "TEXT",
+          "name": "Section Label",
+          "text": "state: disabled",
+          "textStyle": "body/bold-small",
+          "color": "color/content/neutral/secondary",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        {
+          "id": "disabled-row",
+          "type": "FRAME",
+          "name": "Disabled States Row",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "spacing/4xl",
+          "fills": [],
+          "children": [
+            {
+              "id": "disabled-unchecked",
+              "type": "FRAME",
+              "name": "state=Disabled, active=No",
+              "layoutMode": "VERTICAL",
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG",
+              "itemSpacing": "spacing/md",
+              "fills": [],
+              "token": "VpCheckbox/brand/disabled/unchecked",
+              "children": [
+                {
+                  "id": "d-u-wrap",
+                  "type": "FRAME",
+                  "name": "Check and Label Wrap",
+                  "layoutMode": "HORIZONTAL",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "itemSpacing": "spacing/md",
+                  "counterAxisAlignItems": "CENTER",
+                  "fills": [],
+                  "children": [
+                    {
+                      "id": "d-u-input",
+                      "type": "FRAME",
+                      "name": "CheckboxInput",
+                      "width": 20,
+                      "height": 20,
+                      "layoutMode": "VERTICAL",
+                      "layoutSizingHorizontal": "FIXED",
+                      "layoutSizingVertical": "FIXED",
+                      "primaryAxisAlignItems": "CENTER",
+                      "counterAxisAlignItems": "CENTER",
+                      "cornerRadius": "border-radius/sm",
+                      "fills": [{ "type": "SOLID", "color": "color/bg/neutral/secondary" }],
+                      "strokes": [{ "type": "SOLID", "color": "color/border/neutral/tertiary" }],
+                      "strokeWeight": 1.5,
+                      "children": []
+                    },
+                    {
+                      "id": "d-u-label",
+                      "type": "TEXT",
+                      "name": "Label",
+                      "text": "Accept terms and conditions",
+                      "textStyle": "body/small",
+                      "color": "color/content/neutral/disabled",
+                      "layoutSizingHorizontal": "HUG",
+                      "layoutSizingVertical": "HUG"
+                    }
+                  ]
+                },
+                {
+                  "id": "d-u-state",
+                  "type": "TEXT",
+                  "name": "State Label",
+                  "text": "Disabled · Unchecked",
+                  "textStyle": "body/tiny-regular",
+                  "color": "color/content/neutral/secondary",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG"
+                }
+              ]
+            },
+            {
+              "id": "disabled-checked",
+              "type": "FRAME",
+              "name": "state=Disabled, active=Yes",
+              "layoutMode": "VERTICAL",
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG",
+              "itemSpacing": "spacing/md",
+              "fills": [],
+              "token": "VpCheckbox/brand/disabled/checked",
+              "children": [
+                {
+                  "id": "d-c-wrap",
+                  "type": "FRAME",
+                  "name": "Check and Label Wrap",
+                  "layoutMode": "HORIZONTAL",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "itemSpacing": "spacing/md",
+                  "counterAxisAlignItems": "CENTER",
+                  "fills": [],
+                  "children": [
+                    {
+                      "id": "d-c-input",
+                      "type": "FRAME",
+                      "name": "CheckboxInput",
+                      "width": 20,
+                      "height": 20,
+                      "layoutMode": "HORIZONTAL",
+                      "layoutSizingHorizontal": "FIXED",
+                      "layoutSizingVertical": "FIXED",
+                      "primaryAxisAlignItems": "CENTER",
+                      "counterAxisAlignItems": "CENTER",
+                      "cornerRadius": "border-radius/sm",
+                      "fills": [{ "type": "SOLID", "color": "color/bg/brand/disabled" }],
+                      "children": [
+                        {
+                          "id": "d-c-check",
+                          "type": "TEXT",
+                          "name": "Check Icon",
+                          "text": "✓",
+                          "fontFamily": "HK Grotesk",
+                          "fontWeight": 700,
+                          "fontSize": 14,
+                          "color": "#ffffff",
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "d-c-label",
+                      "type": "TEXT",
+                      "name": "Label",
+                      "text": "Accept terms and conditions",
+                      "textStyle": "body/small",
+                      "color": "color/content/neutral/disabled",
+                      "layoutSizingHorizontal": "HUG",
+                      "layoutSizingVertical": "HUG"
+                    }
+                  ]
+                },
+                {
+                  "id": "d-c-state",
+                  "type": "TEXT",
+                  "name": "State Label",
+                  "text": "Disabled · Checked",
+                  "textStyle": "body/tiny-regular",
+                  "color": "color/content/neutral/secondary",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-error",
+      "type": "FRAME",
+      "name": "Error Variant",
+      "layoutMode": "VERTICAL",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "itemSpacing": "spacing/lg",
+      "fills": [],
+      "children": [
+        {
+          "id": "label-error",
+          "type": "TEXT",
+          "name": "Section Label",
+          "text": "variant: error",
+          "textStyle": "body/bold-small",
+          "color": "color/content/neutral/secondary",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        {
+          "id": "error-row",
+          "type": "FRAME",
+          "name": "Error States Row",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "spacing/4xl",
+          "fills": [],
+          "children": [
+            {
+              "id": "error-unchecked",
+              "type": "FRAME",
+              "name": "state=Default, active=No, type=Error",
+              "layoutMode": "VERTICAL",
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG",
+              "itemSpacing": "spacing/md",
+              "fills": [],
+              "token": "VpCheckbox/error/default/unchecked",
+              "children": [
+                {
+                  "id": "e-u-wrap",
+                  "type": "FRAME",
+                  "name": "Check and Label Wrap",
+                  "layoutMode": "HORIZONTAL",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "itemSpacing": "spacing/md",
+                  "counterAxisAlignItems": "CENTER",
+                  "fills": [],
+                  "children": [
+                    {
+                      "id": "e-u-input",
+                      "type": "FRAME",
+                      "name": "CheckboxInput",
+                      "width": 20,
+                      "height": 20,
+                      "layoutMode": "VERTICAL",
+                      "layoutSizingHorizontal": "FIXED",
+                      "layoutSizingVertical": "FIXED",
+                      "primaryAxisAlignItems": "CENTER",
+                      "counterAxisAlignItems": "CENTER",
+                      "cornerRadius": "border-radius/sm",
+                      "fills": [{ "type": "SOLID", "color": "color/bg/neutral/primary" }],
+                      "strokes": [{ "type": "SOLID", "color": "color/bg/error/default" }],
+                      "strokeWeight": 1.5,
+                      "children": []
+                    },
+                    {
+                      "id": "e-u-label",
+                      "type": "TEXT",
+                      "name": "Label",
+                      "text": "This field is required",
+                      "textStyle": "body/small",
+                      "color": "color/bg/error/default",
+                      "layoutSizingHorizontal": "HUG",
+                      "layoutSizingVertical": "HUG"
+                    }
+                  ]
+                },
+                {
+                  "id": "e-u-helper",
+                  "type": "TEXT",
+                  "name": "Helper text",
+                  "text": "Please accept to continue",
+                  "textStyle": "body/tiny-regular",
+                  "color": "color/bg/error/default",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG"
+                },
+                {
+                  "id": "e-u-state",
+                  "type": "TEXT",
+                  "name": "State Label",
+                  "text": "Error · Unchecked",
+                  "textStyle": "body/tiny-regular",
+                  "color": "color/content/neutral/secondary",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG"
+                }
+              ]
+            },
+            {
+              "id": "error-checked",
+              "type": "FRAME",
+              "name": "state=Default, active=Yes, type=Error",
+              "layoutMode": "VERTICAL",
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG",
+              "itemSpacing": "spacing/md",
+              "fills": [],
+              "token": "VpCheckbox/error/default/checked",
+              "children": [
+                {
+                  "id": "e-c-wrap",
+                  "type": "FRAME",
+                  "name": "Check and Label Wrap",
+                  "layoutMode": "HORIZONTAL",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "itemSpacing": "spacing/md",
+                  "counterAxisAlignItems": "CENTER",
+                  "fills": [],
+                  "children": [
+                    {
+                      "id": "e-c-input",
+                      "type": "FRAME",
+                      "name": "CheckboxInput",
+                      "width": 20,
+                      "height": 20,
+                      "layoutMode": "HORIZONTAL",
+                      "layoutSizingHorizontal": "FIXED",
+                      "layoutSizingVertical": "FIXED",
+                      "primaryAxisAlignItems": "CENTER",
+                      "counterAxisAlignItems": "CENTER",
+                      "cornerRadius": "border-radius/sm",
+                      "fills": [{ "type": "SOLID", "color": "color/bg/error/default" }],
+                      "children": [
+                        {
+                          "id": "e-c-check",
+                          "type": "TEXT",
+                          "name": "Check Icon",
+                          "text": "✓",
+                          "fontFamily": "HK Grotesk",
+                          "fontWeight": 700,
+                          "fontSize": 14,
+                          "color": "#ffffff",
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "e-c-label",
+                      "type": "TEXT",
+                      "name": "Label",
+                      "text": "This field is required",
+                      "textStyle": "body/small",
+                      "color": "color/content/neutral/primary",
+                      "layoutSizingHorizontal": "HUG",
+                      "layoutSizingVertical": "HUG"
+                    }
+                  ]
+                },
+                {
+                  "id": "e-c-state",
+                  "type": "TEXT",
+                  "name": "State Label",
+                  "text": "Error · Checked",
+                  "textStyle": "body/tiny-regular",
+                  "color": "color/content/neutral/secondary",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-alignment",
+      "type": "FRAME",
+      "name": "Alignment Right",
+      "layoutMode": "VERTICAL",
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "itemSpacing": "spacing/lg",
+      "fills": [],
+      "children": [
+        {
+          "id": "label-alignment",
+          "type": "TEXT",
+          "name": "Section Label",
+          "text": "alignment: right",
+          "textStyle": "body/bold-small",
+          "color": "color/content/neutral/secondary",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG"
+        },
+        {
+          "id": "alignment-row",
+          "type": "FRAME",
+          "name": "Alignment Row",
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FILL",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": "spacing/4xl",
+          "fills": [],
+          "children": [
+            {
+              "id": "right-unchecked",
+              "type": "FRAME",
+              "name": "alignment=Right, active=No",
+              "layoutMode": "VERTICAL",
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG",
+              "itemSpacing": "spacing/md",
+              "fills": [],
+              "token": "VpCheckbox/brand/default/right/unchecked",
+              "children": [
+                {
+                  "id": "r-u-wrap",
+                  "type": "FRAME",
+                  "name": "Check and Label Wrap",
+                  "layoutMode": "HORIZONTAL",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "itemSpacing": "spacing/md",
+                  "counterAxisAlignItems": "CENTER",
+                  "fills": [],
+                  "children": [
+                    {
+                      "id": "r-u-label",
+                      "type": "TEXT",
+                      "name": "Label",
+                      "text": "Label on the left side",
+                      "textStyle": "body/small",
+                      "color": "color/content/neutral/primary",
+                      "layoutSizingHorizontal": "HUG",
+                      "layoutSizingVertical": "HUG"
+                    },
+                    {
+                      "id": "r-u-input",
+                      "type": "FRAME",
+                      "name": "CheckboxInput",
+                      "width": 20,
+                      "height": 20,
+                      "layoutMode": "VERTICAL",
+                      "layoutSizingHorizontal": "FIXED",
+                      "layoutSizingVertical": "FIXED",
+                      "primaryAxisAlignItems": "CENTER",
+                      "counterAxisAlignItems": "CENTER",
+                      "cornerRadius": "border-radius/sm",
+                      "fills": [{ "type": "SOLID", "color": "color/bg/neutral/primary" }],
+                      "strokes": [{ "type": "SOLID", "color": "color/border/neutral/secondary" }],
+                      "strokeWeight": 1.5,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "r-u-state",
+                  "type": "TEXT",
+                  "name": "State Label",
+                  "text": "Right · Unchecked",
+                  "textStyle": "body/tiny-regular",
+                  "color": "color/content/neutral/secondary",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG"
+                }
+              ]
+            },
+            {
+              "id": "right-checked",
+              "type": "FRAME",
+              "name": "alignment=Right, active=Yes",
+              "layoutMode": "VERTICAL",
+              "layoutSizingHorizontal": "HUG",
+              "layoutSizingVertical": "HUG",
+              "itemSpacing": "spacing/md",
+              "fills": [],
+              "token": "VpCheckbox/brand/default/right/checked",
+              "children": [
+                {
+                  "id": "r-c-wrap",
+                  "type": "FRAME",
+                  "name": "Check and Label Wrap",
+                  "layoutMode": "HORIZONTAL",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG",
+                  "itemSpacing": "spacing/md",
+                  "counterAxisAlignItems": "CENTER",
+                  "fills": [],
+                  "children": [
+                    {
+                      "id": "r-c-label",
+                      "type": "TEXT",
+                      "name": "Label",
+                      "text": "Label on the left side",
+                      "textStyle": "body/small",
+                      "color": "color/content/neutral/primary",
+                      "layoutSizingHorizontal": "HUG",
+                      "layoutSizingVertical": "HUG"
+                    },
+                    {
+                      "id": "r-c-input",
+                      "type": "FRAME",
+                      "name": "CheckboxInput",
+                      "width": 20,
+                      "height": 20,
+                      "layoutMode": "HORIZONTAL",
+                      "layoutSizingHorizontal": "FIXED",
+                      "layoutSizingVertical": "FIXED",
+                      "primaryAxisAlignItems": "CENTER",
+                      "counterAxisAlignItems": "CENTER",
+                      "cornerRadius": "border-radius/sm",
+                      "fills": [{ "type": "SOLID", "color": "color/bg/brand/default" }],
+                      "children": [
+                        {
+                          "id": "r-c-check",
+                          "type": "TEXT",
+                          "name": "Check Icon",
+                          "text": "✓",
+                          "fontFamily": "HK Grotesk",
+                          "fontWeight": 700,
+                          "fontSize": 14,
+                          "color": "#ffffff",
+                          "layoutSizingHorizontal": "HUG",
+                          "layoutSizingVertical": "HUG"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "r-c-state",
+                  "type": "TEXT",
+                  "name": "State Label",
+                  "text": "Right · Checked",
+                  "textStyle": "body/tiny-regular",
+                  "color": "color/content/neutral/secondary",
+                  "layoutSizingHorizontal": "HUG",
+                  "layoutSizingVertical": "HUG"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
